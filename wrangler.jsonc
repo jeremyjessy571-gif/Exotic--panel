@@ -1,0 +1,11 @@
+{
+  "name": "exotic-panel",
+  "main": "worker.js",
+  "compatibility_date": "2024-11-01",
+  "kv_namespaces": [
+    {
+      "binding": "DB",
+      "id": "67cab2fdef854e66935af0a4d8231ec8"
+    }
+  ]
+}
